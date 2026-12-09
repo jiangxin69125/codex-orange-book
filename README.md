@@ -4754,15 +4754,17 @@ codex mcp add 名称 -- 启动命令
 
 示例：
 
+> 安全提醒：STDIO MCP 的启动命令会作为本机程序运行，可以访问当前用户权限范围内的文件和网络。只添加可信来源，并固定已审核的版本；不要让持久配置每次启动都自动追踪最新版。
+
 ```text
-codex mcp add context7 -- npx -y @upstash/context7-mcp
+codex mcp add context7 -- npx -y @upstash/context7-mcp@4.9.8
 ```
 
 这条命令可以理解成：
 
 ```text
 给 Codex 添加一个叫 context7 的 MCP。
-它通过 npx 启动 @upstash/context7-mcp 这个工具。
+它通过 npx 启动固定为 4.9.8 版的 @upstash/context7-mcp 工具。
 ```
 
 ---
@@ -4879,14 +4881,14 @@ config.toml = Codex 的配置文件
 ```text
 [mcp_servers.context7]
 command = "npx"
-args = ["-y", "@upstash/context7-mcp"]
+args = ["-y", "@upstash/context7-mcp@4.9.8"]
 ```
 
 这表示：
 
 ```text
 有一个 MCP server 叫 context7。
-启动命令是 npx -y @upstash/context7-mcp。
+启动命令是 npx -y @upstash/context7-mcp@4.9.8。
 ```
 
 如果你不熟悉配置文件，前期不要手动乱改。
