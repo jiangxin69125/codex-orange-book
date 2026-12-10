@@ -6680,12 +6680,12 @@ PR 的作用不是“走形式”，而是让别人快速知道：
   <img src="assets/images/image-078-f63e9b6ad0.png" alt="一个宠物零食售卖前端页面网站的热销榜页面" width="860">
 </p>
 
-#### 推送更新的代码
+#### 提交更新的代码
 
-检查没有任何问题过后推送更新的代码
+检查没有问题后，先把更新提交到本地 Git 仓库。此时还没有配置远程仓库，不能推送；完成下方“上传到 GitHub 仓库”步骤后再推送。
 
 <p align="center">
-  <img src="assets/images/image-079-d84ddc95b2.png" alt="在GitHub上对“Pet treats”仓库代码进行推送更新的操作界面" width="860">
+  <img src="assets/images/image-079-d84ddc95b2.png" alt="Codex 的提交与推送菜单，其中推送选项在配置远程仓库前不可用" width="860">
 </p>
 
 #### 上传到 GitHub 仓库
